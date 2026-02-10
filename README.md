@@ -13,4 +13,10 @@ Built with Spring Boot + MongoDB.
 - Maven
 - Docker
 
+## Endpoints
+
+- Actuators - added as a probe to determine if the application is started and running correctly.
+  - `/actuator/health` - in all environments
+  - `/actuator/info` - in dev only 
+
 

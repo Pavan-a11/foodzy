@@ -1,0 +1,14 @@
+
+info:
+  app:
+    name: foodzy
+    description: A minimal REST API that models a Swiggy-like food ordering workflow. Built with Spring Boot + MongoDB.
+    version: 0.1.0
+management:
+  info:
+    env:
+      enabled: true
+  endpoints:
+    web:
+      exposure:
+        include: health,info
